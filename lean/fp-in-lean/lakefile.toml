@@ -1,0 +1,10 @@
+name = "fp-in-lean"
+version = "0.1.0"
+defaultTargets = ["fp-in-lean"]
+
+[[lean_lib]]
+name = "FpInLean"
+
+[[lean_exe]]
+name = "fp-in-lean"
+root = "Main"
